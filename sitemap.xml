@@ -7,6 +7,18 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://radarsaludpublica.cl/archivo</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://radarsaludpublica.cl/como-se-arma</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://radarsaludpublica.cl/ediciones/16.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>never</changefreq>
